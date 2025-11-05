@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head bgcolor="green>
+    <meta charset=" UTF-8 ">
+    <title>Prosty formularz Shemet</title>
+    <style background: #q111;>
+        .container {
+            display: flex;
+            gap: 20px;
+            margin-top: 40px;
+            justify-content: center;
+        }
+        
+        .box {
+            border: 1px solid #ff2121;
+            padding: 16px;
+            width: 220px;
+        }
+        
+        .box input {
+            width: 100%;
+            margin-bottom: 8px;
+            box-sizing: border-box;
+        }
+        
+        .buttons {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+            justify-content: flex-end;
+        }
+    </style>
+</head>
+
+<body bgcolor="lightblue ">
+    <form>
+        <div class="container ">
+            <div class="box ">
+                <div bgcolor="blue ">
+                    <label>Imie:</label>
+                    <input type="text " name="imie ">
+                </div>
+                <div>
+                    <label>Nazwisko:</label>
+                    <input type="text " name="nazwisko ">
+                </div>
+                <div>
+                    <label>Klasa:</label>
+                    <input type="text " name="klasa ">
+                </div>
+            </div>
+            <div class="box ">
+                <div>
+                    <label>Liczba 1:</label>
+                    <input type="number " name="liczba1 " min="0 " step="1 ">
+                </div>
+                <div>
+                    <label>Liczba 2:</label>
+                    <input type="number " name="liczba2 " min="0 " step="1 ">
+                </div>
+                <div>
+                    <label>Liczba 3:</label>
+                    <input type="number " name="liczba3 " min="0 " step="1 ">
+                </div>
+                <div class="buttons ">
+                    <button type="submit ">Wyslij</button>
+                    <button type="reset ">Reset</button>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>
+
+</html>

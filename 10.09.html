@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Operacje na stringu</title>
+</head>
+
+<body>
+    <h2>YahorShemet</h2>
+    <input type="text" id="tekstInput" placeholder="Wpisz tekst">
+    <button onclick="zrob()">zrob</button>
+
+    <h3>Wyniki:</h3>
+    <pre id="wynik"></pre>
+
+    <script>
+        function zrob() {
+            let tekst = document.getElementById("tekstInput").value;
+            let wynik = "";
+
+
+            wynik += "Oryginalny tekst: " + tekst + "\n";
+
+
+            let dwieLitery = tekst.substring(0, 2);
+            wynik += "Pierwsze dwie litery: " + dwieLitery + "\n";
+
+
+            let maleLitery = tekst.toLowerCase();
+            wynik += "Małe litery: " + maleLitery + "\n";
+
+            wynik += "Długość tekstu: " + tekst.length + "\n";
+
+
+            let ileA = (maleLitery.match(/a/g) || []).length;
+            wynik += "Liczba liter 'a': " + ileA + "\n";
+
+
+            let zDuza = tekst.charAt(0).toUpperCase() + tekst.slice(1);
+            wynik += "Pierwsza litera duża: " + zDuza + "\n";
+
+            document.getElementById("wynik").textContent = wynik;
+        }
+    </script>
+</body>
+
+</html>
